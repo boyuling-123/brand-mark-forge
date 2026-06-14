@@ -1,0 +1,5 @@
+interface:
+  display_name: "Brand Mark Forge"
+  short_description: "Logo concepts and prompts"
+  default_prompt: "Use $brand-mark-forge to design brand logo concepts from a short creative brief."
+
